@@ -1,5 +1,3 @@
-# The Pro-Nuclear Backbone (VIAN 2026/27, Topic 3, Group A)
-
 ## Files
 
 | File | Produces |
