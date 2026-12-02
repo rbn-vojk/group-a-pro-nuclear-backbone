@@ -1,0 +1,13 @@
+Entity,Year,Land use
+Coal,2021,14.879553
+Coal with carbon capture (CCS),2021,21.056662
+Concentrating solar (tower),2021,19.905025
+Concentrating solar (trough),2021,18.303698
+Gas,2021,1.0387847
+Gas with carbon capture (CCS),2021,1.267329
+Hydropower,2021,33.38814
+Nuclear,2021,0.32926935
+"Solar PV, cadmium (on-ground)",2021,12.646695
+"Solar PV, cadmium (roof)",2021,1.1662726
+"Solar PV, silicon (on-ground)",2021,19.225018
+"Solar PV, silicon (roof)",2021,3.0908835
